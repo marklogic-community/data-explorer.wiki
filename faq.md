@@ -23,4 +23,4 @@ Contact the system owner(s) via github to contribute (or email if you work with 
 Other troubleshooting information is on the main page in README.md
 
 ## Submit Bugs and Issues
-Enter tickets here on github!
+Enter issues here on github! (https://github.com/marklogic-community/data-explorer/issues)
