@@ -1,16 +1,16 @@
 # Frequently Asked Questions
 
-- [I can't log in as admin](#data-explorer-roles-required)
-- [A database I want does not appear in the wizard dropdown](#why-cant-I-see-my-db)
-- [Does this work with JSON and RDF?](#formats-supported)
+- [I can't see pages logged in as admin](#I-cant-see-pages-logged-in-as-admin)
+- [A database not appear in the wizard dropdown](#A-database-not-appear-in-the-wizard-dropdown)
+- [Does this work with JSON and RDF? See Formats Supported.](#formats-supported)
 - [Contributing](#contributing)
 - [Troubleshooting](#troubleshooting)
 - [Submitting Bugs or Issues](#bugs-and-issues)
 
-## Data Explorer Roles Required
+## I can't see pages logged in as admin
 You need a user with the role data-explorer-search-role to search, or data-explorer-wizard-role to create queries and views. An admin user typically does not have those roles. Note that these are enforced by explicit checks for sub-roles which are required, which is why admin does not work.
 
-## Why can't I see my DB
+## A database not appear in the wizard dropdown
 Only databases with Application Servers appear in the dropdown. This avoids having modules, triggers and other infrastructure databases clutter the wizard dropdown.
 
 ## Formats Supported
