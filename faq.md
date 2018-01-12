@@ -5,7 +5,7 @@
 - [Formats Supported (XML only for now)](#formats-supported)
 - [Contributing](#contributing)
 - [Troubleshooting](#troubleshooting)
-- [Submitting Bugs or Issues](#bugs-and-issues)
+- [Submit Bugs and Issues](#submit-bugs-and-issues)
 
 ## I can't see pages logged in as admin
 You need a user with the role data-explorer-search-role to search, or data-explorer-wizard-role to create queries and views. An admin user typically does not have those roles. Note that these are enforced by explicit checks for sub-roles which are required, which is why admin does not work.
@@ -19,8 +19,8 @@ Currently, only XML is supported. JSON is in the works, and RDF is planned for a
 ## Contributing
 Contact the system owner(s) via github to contribute (or email if you work with or know them)
 
-##troubleshooting
+## Troubleshooting
 Other troubleshooting information is on the main page in README.md
 
-##bugs-and-issues
+## Submit Bugs and Issues
 Enter tickets here on github!
