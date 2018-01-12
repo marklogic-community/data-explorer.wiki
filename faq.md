@@ -2,7 +2,7 @@
 
 - [I can't see pages logged in as admin](#I-cant-see-pages-logged-in-as-admin)
 - [A database not appear in the wizard dropdown](#A-database-not-appear-in-the-wizard-dropdown)
-- [Does this work with JSON and RDF? See Formats Supported.](#formats-supported)
+- [Formats Supported (XML only for now)](#formats-supported)
 - [Contributing](#contributing)
 - [Troubleshooting](#troubleshooting)
 - [Submitting Bugs or Issues](#bugs-and-issues)
