@@ -22,7 +22,8 @@ _The exception is the built-in test data set (farmers market records) loaded via
 It is also possible that your sample record used to define the queries has element names (XML local names or XML namespaces) that do not match the data in the database.
 
 ## Formats Supported
-Currently, only XML is supported. JSON is in the works, and RDF is planned for at least link specification in future features.
+Currently, XML and JSON are supported.
+Both RDF and configuration based associations planned.
 
 ## Contributing
 Contact the system owner(s) via github to contribute (or email if you work with or know them)
